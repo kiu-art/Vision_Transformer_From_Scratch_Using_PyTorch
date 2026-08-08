@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+# Re-include the gitignore file itself
+!.gitignore
+
+# Allow specific files to be tracked
+!*.ipynb
+!README*
